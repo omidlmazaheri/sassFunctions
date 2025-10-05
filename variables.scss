@@ -1,0 +1,17 @@
+// Theme selector: 'dark' or 'light'
+$theme: dark;
+
+// Define color palettes
+$light-theme: (
+  bg: #ffffff,
+  text: #212529,
+  primary: #0d6efd,
+  card: #f8f9fa
+);
+
+$dark-theme: (
+  bg: #121212,
+  text: #f8f9fa,
+  primary: #0d6efd,
+  card: #1e1e1e
+);

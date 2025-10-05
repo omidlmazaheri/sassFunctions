@@ -1,0 +1,19 @@
+.services {
+    background-color: theme-color(bg);
+    color: theme-color(text);
+    padding: 4rem 0;
+  
+    .card {
+      background-color: theme-color(card);
+      color: theme-color(text);
+      border: none;
+      @include transition(all);
+  
+      &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        background-color: color-shade(theme-color(card), 10%);
+      }
+    }
+  }
+  

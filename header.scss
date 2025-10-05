@@ -1,0 +1,18 @@
+header {
+    background-color: theme-color(bg);
+    color: theme-color(text);
+    border-bottom: 1px solid color-shade(theme-color(primary), 20%);
+    padding: 1rem 0;
+  
+    nav a {
+      color: theme-color(text);
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: 500;
+  
+      &:hover {
+        color: color-shade(theme-color(primary), 15%);
+      }
+    }
+  }
+  
